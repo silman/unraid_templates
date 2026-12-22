@@ -16,7 +16,6 @@ You can get a Foundry Virtual Tabletop instance up and running in minutes using 
   <Category>GameServers:</Category>
   <WebUI>http://[IP]:[PORT:30000]</WebUI>
   <TemplateURL/>
-  <Icon>https://www.foundryvtt.wiki/fvtt-solid-512.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
